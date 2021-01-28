@@ -10,31 +10,19 @@ public protocol ProofOperatorProtocol: Codable
 
 ## Requirements
 
-## Key
-
-``` swift
-associatedtype Key
-```
-
-## Data
-
-``` swift
-associatedtype Data
-```
-
-## run(\_:)
+### run(\_:​)
 
 ``` swift
 func run(_ data: [Data]) throws -> [Data]
 ```
 
-## key
+### key
 
 ``` swift
 var key: Key
 ```
 
-## type
+### type
 
 ``` swift
 var type: String

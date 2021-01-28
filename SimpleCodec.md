@@ -6,7 +6,7 @@ public struct SimpleCodec: CoderType
 
 ## Inheritance
 
-[`CoderType`](/CoderType)
+[`CoderType`](./CoderType)
 
 ## Methods
 

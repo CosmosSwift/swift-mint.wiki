@@ -6,13 +6,13 @@ public protocol CoderType
 
 ## Requirements
 
-## encode(\_:)
+### encode(\_:​)
 
 ``` swift
 static func encode(_ data: Data) -> Data
 ```
 
-## mustMarshalBinaryLengthPrefixed(\_:)
+### mustMarshalBinaryLengthPrefixed(\_:​)
 
 ``` swift
 static func mustMarshalBinaryLengthPrefixed<ProofOperator: ProofOperatorProtocol>(_ pop: ProofOperator) -> Data

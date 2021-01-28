@@ -40,12 +40,6 @@ public init?(path: String)
 public init?(_ bytes: [UInt8])
 ```
 
-### `init()`
-
-``` swift
-fileprivate init()
-```
-
 ## Enumeration Cases
 
 ### `empty`

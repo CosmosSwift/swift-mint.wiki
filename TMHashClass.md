@@ -6,7 +6,7 @@ public final class TMHashClass: HashType
 
 ## Inheritance
 
-[`HashType`](/HashType)
+[`HashType`](./HashType)
 
 ## Initializers
 
@@ -33,7 +33,7 @@ let value: [UInt8]
 ### `size`
 
 ``` swift
-let size: Int
+let size: Int = 32
 ```
 
 ## Methods

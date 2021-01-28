@@ -6,7 +6,7 @@ public struct SimpleValueOp<Hash: HashType, Codec: CoderType>: ProofOperatorProt
 
 ## Inheritance
 
-[`ProofOperatorProtocol`](/ProofOperatorProtocol)
+[`ProofOperatorProtocol`](./ProofOperatorProtocol)
 
 ## Properties
 
@@ -16,16 +16,10 @@ public struct SimpleValueOp<Hash: HashType, Codec: CoderType>: ProofOperatorProt
 let key: Data
 ```
 
-### `proof`
-
-``` swift
-let proof: SimpleProof<Hash>
-```
-
 ### `type`
 
 ``` swift
-let type: String
+let type: String = "SimpleValueOp"
 ```
 
 ## Methods
