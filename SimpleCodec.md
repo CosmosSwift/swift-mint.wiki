@@ -13,7 +13,7 @@ public struct SimpleCodec: CoderType
 ### `encode(_:)`
 
 ``` swift
-public static func encode(_ data: Data) -> Data
+public static func encode(_ object: Data) throws -> Data
 ```
 
 ### `mustMarshalBinaryLengthPrefixed(_:)`

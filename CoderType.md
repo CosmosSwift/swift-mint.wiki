@@ -9,7 +9,7 @@ public protocol CoderType
 ### encode(\_:​)
 
 ``` swift
-static func encode(_ data: Data) -> Data
+static func encode(_ object: Data) throws -> Data
 ```
 
 ### mustMarshalBinaryLengthPrefixed(\_:​)
