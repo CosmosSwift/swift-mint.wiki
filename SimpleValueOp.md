@@ -19,7 +19,7 @@ let key: Data
 ### `type`
 
 ``` swift
-let type: String = "SimpleValueOp"
+var type: String
 ```
 
 ## Methods
